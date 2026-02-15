@@ -1,2 +1,4 @@
 a=30
-print(a)
+print(a) 
+b=20
+print(b)
